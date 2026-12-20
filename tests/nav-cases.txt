@@ -1,0 +1,35 @@
+# Arrow-key and scroll cases (seen on Casio's own HOME screen, 4 columns, 3 visible rows).
+# move N FROM KEY TO   : with N items, cursor FROM, key KEY -> cursor TO
+# scroll CURSOR FROM TO : first visible row FROM, cursor CURSOR -> first visible row TO
+move 21 0 RIGHT 1   # HOME right
+move 21 1 DOWN 5   # HOME down
+move 21 13 DOWN 17   # HOME down row 3
+move 21 17 UP 13   # HOME up
+move 21 1 UP 20   # HOME up from top, empty column lands on last
+move 21 0 LEFT 20   # HOME left from first wraps to last
+move 21 20 RIGHT 0   # HOME right from last wraps to first
+move 21 0 UP 20   # HOME up from top, column 0
+move 21 20 DOWN 0   # HOME down from last row wraps to top
+move 21 2 UP 20   # HOME up from top, column 2
+move 21 20 UP 16   # HOME up from last
+scroll 13 0 1   # HOME scrolls one row down
+scroll 17 1 2   # HOME scrolls one row down again
+scroll 20 0 3   # HOME wrap to last shows the last 3 rows
+scroll 0 3 0   # HOME wrap to first shows the top
+scroll 9 1 1   # visible row does not scroll
+move 1 0 LEFT 0   # one add-in left
+move 1 0 RIGHT 0   # one add-in right
+move 1 0 UP 0   # one add-in up
+move 1 0 DOWN 0   # one add-in down
+move 4 3 RIGHT 0   # one row right wraps
+move 4 2 DOWN 2   # one row down stays
+move 4 2 UP 2   # one row up stays
+move 5 3 DOWN 4   # short last row lands on last
+move 5 4 DOWN 0   # down from last row goes to top
+move 5 3 UP 4   # up from top, short row lands on last
+move 8 6 DOWN 2   # full rows wrap in column
+move 8 6 UP 2   # full rows up
+move 12 11 RIGHT 0   # 12 right from last
+move 13 11 DOWN 12   # 13 down to the lone last
+move 13 12 UP 8   # 13 up from the lone last
+move 5 2 EXE 2   # other keys don't move

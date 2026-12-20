@@ -1,0 +1,6 @@
+build/
+testdata/
+host/build/
+*.ppm
+out/
+__pycache__/
